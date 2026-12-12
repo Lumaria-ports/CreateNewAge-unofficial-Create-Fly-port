@@ -1,0 +1,10 @@
+{
+  "fabric:type": "create_new_age:obj",
+  "model": "create_new_age:models/block/generator_coil/generator_coil.obj",
+  "parent": "block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "0": "create_new_age:block/generator_coil",
+    "particle": "create_new_age:block/generator_coil"
+  }
+}

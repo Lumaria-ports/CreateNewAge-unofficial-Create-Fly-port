@@ -1,0 +1,10 @@
+{
+  "type": "create_new_age:energising",
+  "energy_needed": 10000,
+  "results": [
+    {
+      "id": "create_new_age:overcharged_diamond"
+    }
+  ],
+  "ingredient": "#c:gems/diamond"
+}

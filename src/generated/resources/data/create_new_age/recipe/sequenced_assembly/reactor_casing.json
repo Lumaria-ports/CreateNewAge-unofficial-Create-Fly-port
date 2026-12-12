@@ -1,0 +1,36 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": "minecraft:bricks",
+  "sequence": [
+    {
+      "type": "create_new_age:energising",
+      "energy_needed": 500,
+      "results": [
+        "$result"
+      ],
+      "ingredient": "$ingredient"
+    },
+    {
+      "type": "create:deploying",
+      "results": [
+        "$result"
+      ],
+      "target": "$ingredient",
+      "ingredient": "#c:plates/iron"
+    },
+    {
+      "type": "create:pressing",
+      "results": [
+        "$result"
+      ],
+      "ingredient": "$ingredient"
+    }
+  ],
+  "transitional_item": {
+    "id": "create_new_age:incomplete_reactor_casing"
+  },
+  "result": {
+    "count": 4,
+    "id": "create_new_age:reactor_casing"
+  }
+}

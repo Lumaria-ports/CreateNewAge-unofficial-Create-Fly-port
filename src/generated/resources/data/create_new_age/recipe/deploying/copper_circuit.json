@@ -1,0 +1,10 @@
+{
+  "type": "create:deploying",
+  "results": [
+    {
+      "id": "create_new_age:copper_circuit"
+    }
+  ],
+  "target": "create_new_age:blank_circuit",
+  "ingredient": "create_new_age:copper_wire"
+}

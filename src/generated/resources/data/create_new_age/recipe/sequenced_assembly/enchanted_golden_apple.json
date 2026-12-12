@@ -1,0 +1,37 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": "minecraft:apple",
+  "loops": 4,
+  "sequence": [
+    {
+      "type": "create_new_age:energising",
+      "energy_needed": 2000000,
+      "results": [
+        "$result"
+      ],
+      "ingredient": "$ingredient"
+    },
+    {
+      "type": "create:deploying",
+      "results": [
+        "$result"
+      ],
+      "target": "$ingredient",
+      "ingredient": "#c:storage_blocks/gold"
+    },
+    {
+      "type": "create:deploying",
+      "results": [
+        "$result"
+      ],
+      "target": "$ingredient",
+      "ingredient": "#c:storage_blocks/gold"
+    }
+  ],
+  "transitional_item": {
+    "id": "create_new_age:incomplete_enchanted_golden_apple"
+  },
+  "result": {
+    "id": "minecraft:enchanted_golden_apple"
+  }
+}

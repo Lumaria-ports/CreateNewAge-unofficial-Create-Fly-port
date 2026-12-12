@@ -1,0 +1,34 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": "create_new_age:radioactive_thorium",
+  "sequence": [
+    {
+      "type": "create:pressing",
+      "results": [
+        "$result"
+      ],
+      "ingredient": "$ingredient"
+    },
+    {
+      "type": "create:deploying",
+      "results": [
+        "$result"
+      ],
+      "target": "$ingredient",
+      "ingredient": "#c:plates/iron"
+    },
+    {
+      "type": "create:pressing",
+      "results": [
+        "$result"
+      ],
+      "ingredient": "$ingredient"
+    }
+  ],
+  "transitional_item": {
+    "id": "create_new_age:incomplete_fuel"
+  },
+  "result": {
+    "id": "create_new_age:nuclear_fuel"
+  }
+}

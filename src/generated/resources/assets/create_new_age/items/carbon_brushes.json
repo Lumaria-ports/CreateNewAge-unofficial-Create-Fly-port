@@ -1,0 +1,67 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "create_new_age:item/carbon_brushes"
+      },
+      {
+        "type": "minecraft:model",
+        "model": "create_new_age:item/carbon_brushes_shaft",
+        "transformation": {
+          "translation": [
+            -0.190887,
+            0.0,
+            0.650584
+          ],
+          "left_rotation": [
+            0.0,
+            0.479426,
+            0.0,
+            0.877583
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "right_rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "type": "minecraft:model",
+        "model": "create_new_age:item/carbon_brushes_coil",
+        "transformation": {
+          "translation": [
+            -0.190887,
+            0.0,
+            0.650584
+          ],
+          "left_rotation": [
+            0.0,
+            0.479426,
+            0.0,
+            0.877583
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "right_rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  }
+}
