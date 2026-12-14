@@ -97,6 +97,7 @@
 
   "emi.category.create_new_age.energising": "充电",
   "recipe.assembly.energising": "充电",
+  "create.recipe.assembly.create_new_age.energising": "充电",
   "tooltip.create_new_age.motor_extension": "放置在电动机后方",
 
   "create_new_age.ponder.energiser.header": "激发器",

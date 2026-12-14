@@ -7,6 +7,7 @@ import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
 import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
+import net.fabricmc.fabric.api.recipe.v1.sync.RecipeSynchronization;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -36,6 +37,8 @@ public class CreateNewAge implements ModInitializer {
         CNAEffects.load();
         CNASounds.load();
         CNARecipeTypes.load();
+        // clients need the recipes for the JEI pages
+        RecipeSynchronization.synchronizeRecipeSerializer(CNARecipeTypes.ENERGISING_SERIALIZER);
         magnetPlacementHelperId = PlacementHelpers.register(new MagnetPlacementHelper());
         BoilerHeater.REGISTRY.register(CNABlocks.HEATER.get(),
                 (level, pos, state) -> state.getValue(HeaterBlock.STRENGTH).ordinal() - 1);

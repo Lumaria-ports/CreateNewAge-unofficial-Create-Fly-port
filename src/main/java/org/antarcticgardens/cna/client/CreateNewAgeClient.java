@@ -18,6 +18,7 @@ import com.zurrtum.create.client.infrastructure.model.CTModel;
 import com.zurrtum.create.client.ponder.foundation.PonderIndex;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.PictureInPictureRendererRegistry;
 import net.minecraft.core.Direction;
 import net.minecraft.util.Mth;
 import net.minecraft.world.level.block.Block;
@@ -41,6 +42,7 @@ public class CreateNewAgeClient implements ClientModInitializer {
         renderers();
         behaviours();
         ItemTooltips.register();
+        PictureInPictureRendererRegistry.register(context -> new EnergiserStepRenderer());
         PonderIndex.addPlugin(new CNAPonders());
     }
 

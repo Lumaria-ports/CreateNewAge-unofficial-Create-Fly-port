@@ -1,5 +1,6 @@
 {
   "recipe.assembly.energising": "Energizante",
+  "create.recipe.assembly.create_new_age.energising": "Energizante",
   "create.tooltip.create_new_age.energy_stored": "Energía almacenada: ",
   "create.tooltip.create_new_age.energy_stats": "Estadísticas de energía:",
   "create.tooltip.create_new_age.energy_usage": "Uso de energía: ",

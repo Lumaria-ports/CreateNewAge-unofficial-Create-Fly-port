@@ -11,7 +11,8 @@
   "accessWidener": "create_new_age.classtweaker",
   "entrypoints": {
     "main": ["org.antarcticgardens.cna.CreateNewAge"],
-    "client": ["org.antarcticgardens.cna.client.CreateNewAgeClient"]
+    "client": ["org.antarcticgardens.cna.client.CreateNewAgeClient"],
+    "jei_mod_plugin": ["org.antarcticgardens.cna.client.jei.CNAJeiPlugin"]
   },
   "depends": {
     "fabricloader": ">=0.20.1",

@@ -2,6 +2,7 @@
 "create_new_age.monkey_edition": "Create: New Age [Monkey Edition]",
 
 "recipe.assembly.energising": "Elektrizasyon",
+"create.recipe.assembly.create_new_age.energising": "Elektrizasyon",
 "create.tooltip.create_new_age.energy_stored": "Bu kadar enerji tutabilir: ",
 "create.tooltip.create_new_age.energy_stats": "Enerji informasyonu: ",
 "create.tooltip.create_new_age.energy_usage": "Bu kadar enerji kullanır: ",

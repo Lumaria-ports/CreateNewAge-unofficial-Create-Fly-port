@@ -164,6 +164,7 @@
   "item.create_new_age.wire.message.too_far": "Too far away! Maximum wire length is %d blocks",
   "item.create_new_age.wire.message.unbound": "Unbound from connector",
   "recipe.assembly.energising": "Energizing",
+  "create.recipe.assembly.create_new_age.energising": "Energizing",
   "tab.create_new_age.tab": "Create: New Age",
   "tooltip.create_new_age.motor_extension": "Placed behind a motor"
 }

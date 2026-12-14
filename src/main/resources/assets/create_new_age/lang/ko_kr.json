@@ -2,6 +2,7 @@
   "create_new_age.monkey_edition": "Create: New Age [Monkey Edition]",
 
   "recipe.assembly.energising": "Energizing",
+  "create.recipe.assembly.create_new_age.energising": "Energizing",
   "create.tooltip.create_new_age.energy_stored": "에너지 저장량: ",
   "create.tooltip.create_new_age.energy_stats": "Energy Stats: ",
   "create.tooltip.create_new_age.energy_usage": "에너지 사용량: ",

@@ -1,5 +1,6 @@
 {
   "recipe.assembly.energising": "Электризация",
+  "create.recipe.assembly.create_new_age.energising": "Электризация",
   "create.tooltip.create_new_age.energy_stored": "Хранит энергии: ",
   "create.tooltip.create_new_age.energy_stats": "Сведения об энергии: ",
   "create.tooltip.create_new_age.energy_usage": "Использует энергии: ",
