@@ -12,6 +12,7 @@
 >   sequenced assembly pages. Since 1.2.2 the server needs the same version, so it can send the recipes
 > - **Left out:** ComputerCraft support, the "monkey edition" pack, REI and EMI pages
 > - **Testing:** main machines run on a test server; the owner has tried it in game, not exhaustively
+> - **Art:** the original mod's. No texture matched Create's in a pixel check.
 > - **License:** BSD-3-Clause, as before (see `LICENSE`); contributors are listed in `CREDITS.md`
 > - **Modified:** December 2026
 
